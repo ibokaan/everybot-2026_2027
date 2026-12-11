@@ -18,3 +18,29 @@ WPILib tarafından önerilen standarttır
 time based yerine tercih edilmesinde time basedde gördüğüm başlıca eksiler de şunlar; Aynı anda birden fazla sistem çalışıyorsa çakışmalar olası bu yarısma esnasında istenmeyen bi durum Kücük bir değişiklik veya gecmiste yapılan bir hatayı duzeltmek, debugging imkansız çünkü herşey iç içe çok uğraştırıcı ve karmaşık sistemler için cok basit kalıyor Okunabilirliği düşük tek yerde kod duzenine sahip
 
 Tek artısı öğrenmesinin Command Based'e göre daha kolay ve kısa olması
+
+ Shooter Subsystem
+
+Shooter Nedir?
+Shooter, FRC robotlarında oyun parçalarını belirli hedeflere fırlatmak için kullanılan sistemdir. Robotun oyun sırasında puan kazanmasına yardımcı olur.
+Nasıl Çalışır?
+Shooter sisteminde bir motor bulunur. Motor çalıştığında fırlatma mekanizması döner ve oyun parçasını hedefe doğru gönderir.
+
+Kullanım Alanları
+- Oyun parçalarını hedefe fırlatmak.
+- Robotun puan kazanmasını sağlamak.
+- Oyun sırasında hızlı ve kontrollü atış yapmak.
+
+Kod Hakkında
+Bu projede Shooter sistemini kontrol etmek için `ShooterSubsystem` sınıfını oluşturduk.
+
+- shoot(): Shooter motorunu çalıştırır.
+- stop(): Motoru durdurur.
+- shootCommand(): Shooter'ın çalışmasını ve komut bittiğinde durmasını sağlar.
+
+Shooter, Xbox Controller üzerindeki sağ bumper tuşuna basılı tutulduğunda çalışır. Tuş bırakıldığında ise durur.
+
+Kullanılan Teknolojiler
+- Java
+- WPILib
+- REVLib
