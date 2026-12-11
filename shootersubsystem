@@ -1,0 +1,23 @@
+
+package frc.robot.subsystems;
+
+import edu.wpi.first.wpilibj2.command.SubsystemBase;
+import com.revrobotics.spark.SparkMax;
+import com.revrobotics.spark.SparkLowLevel.MotorType;
+
+public class ShooterSubsystem extends SubsystemBase {
+
+    private final SparkMax shooterMotor;
+
+    public ShooterSubsystem() {
+        shooterMotor = new SparkMax(10, MotorType.kBrushless);
+    }
+
+    public void shoot() {
+        shooterMotor.set(1.0);
+    }
+
+    public void stop() {
+        shooterMotor.set(0);
+    }
+}
